@@ -1,4 +1,4 @@
-from domain.agent.base_agent import BaseAgent
+from domain.agents.base_agent import BaseAgent
 from domain.state import SubTask
 
 class ResearcherAgent(BaseAgent):
