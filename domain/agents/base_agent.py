@@ -4,7 +4,7 @@ from langchain_ollama import OllamaLLM
 import logging
 import json
 import time
-
+import random 
 logger = logging.getLogger("agentswarm.agent")
 
 class BaseAgent(ABC):
@@ -23,7 +23,8 @@ class BaseAgent(ABC):
             "agent": self.name,
             "subtask_id": subtask["id"]
         }))
-        
+        if random.random() < 0.3:
+            raise Exception("Simulated random failure")
         try:
             prompt = self._build_prompt(subtask)
             result = self.llm.invoke(prompt)

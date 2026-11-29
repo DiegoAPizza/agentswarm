@@ -6,12 +6,15 @@ class SynthesizerAgent(BaseAgent):
         super().__init__(name="synthesizer")
     
     def _build_prompt(self, subtask: SubTask) -> str:
-        return f""""You are a synthesis specialist.
-Your task is to synthesize the research findings into a coherent summary.
-Research findings:
-{subtask['results']}
+        return f"""You are a synthesis specialist.
+        Synthesize all the following research and analysis into one cohesive final report.
+
+All findings:
+{subtask['description']}
+
 Provide:
-- A concise summary of the key points
-- Insights and implications
-Synthesis summary:
-    """
+- Executive summary
+- Key insights across all topics
+- Conclusions and recommendations
+
+Final Report:"""

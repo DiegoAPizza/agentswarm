@@ -1,0 +1,91 @@
+2026-11-28 21:05:14,868 - agentswarm.coordinator - ERROR - Failed to decompose task: BaseLLM.generate() missing 2 required positional arguments: 'self' and 'prompts'
+2026-11-28 21:05:16,237 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "researcher", "subtask_id": "subtask-001"}
+2026-11-28 21:05:16,238 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-001"}
+2026-11-28 21:05:16,238 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-28 21:05:16,238 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-28 21:05:16,238 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "researcher", "subtask_id": "subtask-003"}
+2026-11-28 21:05:16,242 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-003"}
+2026-11-28 21:06:11,373 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-002", "elapsed_seconds": 55.14}
+2026-11-28 21:06:11,373 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-28 21:06:15,962 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-003", "elapsed_seconds": 59.72}
+2026-11-28 21:06:15,962 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-28 21:06:20,939 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-001", "elapsed_seconds": 64.7}
+2026-11-28 21:06:20,939 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-28 21:38:07,766 - agentswarm.coordinator - ERROR - Failed to decompose task: BaseLLM.invoke() missing 1 required positional argument: 'input'
+2026-11-28 21:38:09,265 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "researcher", "subtask_id": "subtask-001"}
+2026-11-28 21:38:09,265 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-001"}
+2026-11-28 21:38:09,265 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-28 21:38:09,266 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-28 21:38:09,266 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "researcher", "subtask_id": "subtask-003"}
+2026-11-28 21:38:09,267 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-003"}
+2026-11-28 21:38:15,912 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-003", "elapsed_seconds": 6.65}
+2026-11-28 21:38:15,912 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-28 21:38:19,440 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-001", "elapsed_seconds": 10.18}
+2026-11-28 21:38:19,440 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-28 21:38:25,632 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-002", "elapsed_seconds": 16.37}
+2026-11-28 21:38:25,633 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-28 21:48:40,540 - agentswarm.coordinator - ERROR - Failed to decompose task: BaseLLM.invoke() missing 1 required positional argument: 'input'
+2026-11-29 14:02:23,752 - agentswarm.coordinator - ERROR - Failed to decompose task: BaseLLM.invoke() missing 1 required positional argument: 'input'
+2026-11-29 14:02:25,596 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "worker", "subtask_id": "subtask-001"}
+2026-11-29 14:02:25,597 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-001"}
+2026-11-29 14:02:25,597 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "worker", "subtask_id": "subtask-002"}
+2026-11-29 14:02:25,598 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-29 14:02:25,598 - agentswarm.blackboard - INFO - {"event": "subtask_claimed", "agent": "worker", "subtask_id": "subtask-003"}
+2026-11-29 14:02:25,598 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-003"}
+2026-11-29 14:03:28,160 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-003", "elapsed_seconds": 62.56}
+2026-11-29 14:03:28,161 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-29 14:03:34,977 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-002", "elapsed_seconds": 69.38}
+2026-11-29 14:03:34,978 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-29 14:03:41,915 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-001", "elapsed_seconds": 76.32}
+2026-11-29 14:03:41,915 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-29 14:19:15,666 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-001"}
+2026-11-29 14:19:15,667 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-29 14:19:15,673 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-003"}
+2026-11-29 14:19:24,086 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-002", "elapsed_seconds": 8.42}
+2026-11-29 14:19:24,087 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-29 14:19:28,445 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-001", "elapsed_seconds": 12.78}
+2026-11-29 14:19:28,446 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-29 14:19:35,250 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-003", "elapsed_seconds": 19.58}
+2026-11-29 14:19:35,251 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-29 14:40:09,606 - agentswarm.coordinator - ERROR - Failed to decompose task: Expecting ',' delimiter: line 4 column 190 (char 482)
+2026-11-29 14:40:11,101 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-001"}
+2026-11-29 14:40:11,102 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-002"}
+2026-11-29 14:40:11,103 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-003"}
+2026-11-29 14:40:14,449 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-001", "elapsed_seconds": 3.35}
+2026-11-29 14:40:14,450 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-29 14:40:14,450 - agentswarm.coordinator - INFO - {"event": "subtask_retry", "subtask_id": "subtask-002", "retry_number": 1}
+2026-11-29 14:40:14,450 - agentswarm.coordinator - INFO - {"event": "subtask_retry", "subtask_id": "subtask-003", "retry_number": 1}
+2026-11-29 14:40:14,450 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-002"}
+2026-11-29 14:40:14,450 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-003"}
+2026-11-29 14:40:17,499 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-002", "elapsed_seconds": 3.05}
+2026-11-29 14:40:17,500 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-29 14:40:20,883 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-003", "elapsed_seconds": 6.43}
+2026-11-29 14:40:20,883 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-29 15:52:15,607 - agentswarm.coordinator - ERROR - Failed to decompose task: Expecting ',' delimiter: line 4 column 196 (char 537)
+2026-11-29 15:52:17,689 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-001"}
+2026-11-29 15:52:17,690 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-002"}
+2026-11-29 15:52:17,691 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-003"}
+2026-11-29 15:52:20,752 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-001", "elapsed_seconds": 3.06}
+2026-11-29 15:52:20,753 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-29 15:52:21,968 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-003", "elapsed_seconds": 4.28}
+2026-11-29 15:52:21,968 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-29 15:52:21,969 - agentswarm.coordinator - INFO - {"event": "subtask_retry", "subtask_id": "subtask-002", "retry_number": 1}
+2026-11-29 15:52:21,969 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-002"}
+2026-11-29 15:52:25,103 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-002", "elapsed_seconds": 3.13}
+2026-11-29 15:52:25,103 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-29 15:52:25,700 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "synthesizer", "subtask_id": "subtask-synthesis"}
+2026-11-29 15:52:31,629 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "synthesizer", "subtask_id": "subtask-synthesis", "elapsed_seconds": 5.93}
+2026-11-29 19:44:42,345 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-001"}
+2026-11-29 19:44:42,346 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-29 19:44:42,347 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-003"}
+2026-11-29 19:44:46,881 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-001", "elapsed_seconds": 4.54}
+2026-11-29 19:44:46,881 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-001"}
+2026-11-29 19:44:46,882 - agentswarm.coordinator - INFO - {"event": "subtask_retry", "subtask_id": "subtask-002", "retry_number": 1}
+2026-11-29 19:44:46,882 - agentswarm.coordinator - INFO - {"event": "subtask_retry", "subtask_id": "subtask-003", "retry_number": 1}
+2026-11-29 19:44:46,882 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "researcher", "subtask_id": "subtask-002"}
+2026-11-29 19:44:46,883 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "analyst", "subtask_id": "subtask-003"}
+2026-11-29 19:44:51,148 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "researcher", "subtask_id": "subtask-002", "elapsed_seconds": 4.27}
+2026-11-29 19:44:51,148 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-002"}
+2026-11-29 19:44:55,187 - agentswarm.agent - INFO - {"event": "agent_completed", "agent": "analyst", "subtask_id": "subtask-003", "elapsed_seconds": 8.3}
+2026-11-29 19:44:55,187 - agentswarm.blackboard - INFO - {"event": "subtask_completed", "subtask_id": "subtask-003"}
+2026-11-29 19:44:55,654 - agentswarm.agent - INFO - {"event": "agent_started", "agent": "synthesizer", "subtask_id": "subtask-synthesis"}
